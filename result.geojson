@@ -6,9 +6,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 0,
-        "average_temperature": 22.0277,
-        "min_temperature": 17.4142,
-        "max_temperature": 29.1923
+        "average_temperature": 14.4535,
+        "min_temperature": 8.4294,
+        "max_temperature": 23.3271
       },
       "geometry": {
         "type": "Polygon",
@@ -43,9 +43,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 1,
-        "average_temperature": 22.0384,
-        "min_temperature": 17.4149,
-        "max_temperature": 29.2092
+        "average_temperature": 14.4572,
+        "min_temperature": 8.4285,
+        "max_temperature": 23.3346
       },
       "geometry": {
         "type": "Polygon",
@@ -80,9 +80,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 2,
-        "average_temperature": 22.0501,
-        "min_temperature": 17.4158,
-        "max_temperature": 29.2275
+        "average_temperature": 14.4612,
+        "min_temperature": 8.4274,
+        "max_temperature": 23.3427
       },
       "geometry": {
         "type": "Polygon",
@@ -117,9 +117,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 3,
-        "average_temperature": 22.0625,
-        "min_temperature": 17.4167,
-        "max_temperature": 29.2468
+        "average_temperature": 14.4656,
+        "min_temperature": 8.4264,
+        "max_temperature": 23.3514
       },
       "geometry": {
         "type": "Polygon",
@@ -154,9 +154,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 4,
-        "average_temperature": 22.0754,
-        "min_temperature": 17.4178,
-        "max_temperature": 29.2668
+        "average_temperature": 14.4701,
+        "min_temperature": 8.4254,
+        "max_temperature": 23.3604
       },
       "geometry": {
         "type": "Polygon",
@@ -191,9 +191,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 5,
-        "average_temperature": 22.0883,
-        "min_temperature": 17.4188,
-        "max_temperature": 29.287
+        "average_temperature": 14.4747,
+        "min_temperature": 8.4243,
+        "max_temperature": 23.3695
       },
       "geometry": {
         "type": "Polygon",
@@ -228,9 +228,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 6,
-        "average_temperature": 22.1011,
-        "min_temperature": 17.4198,
-        "max_temperature": 29.3069
+        "average_temperature": 14.4793,
+        "min_temperature": 8.4233,
+        "max_temperature": 23.3784
       },
       "geometry": {
         "type": "Polygon",
@@ -265,9 +265,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 7,
-        "average_temperature": 21.9804,
-        "min_temperature": 17.3314,
-        "max_temperature": 29.1754
+        "average_temperature": 14.3694,
+        "min_temperature": 8.3743,
+        "max_temperature": 23.2644
       },
       "geometry": {
         "type": "Polygon",
@@ -302,9 +302,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 8,
-        "average_temperature": 21.9979,
-        "min_temperature": 17.3332,
-        "max_temperature": 29.2024
+        "average_temperature": 14.3758,
+        "min_temperature": 8.3731,
+        "max_temperature": 23.2768
       },
       "geometry": {
         "type": "Polygon",
@@ -339,9 +339,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 9,
-        "average_temperature": 22.0169,
-        "min_temperature": 17.3352,
-        "max_temperature": 29.2317
+        "average_temperature": 14.3829,
+        "min_temperature": 8.372,
+        "max_temperature": 23.2903
       },
       "geometry": {
         "type": "Polygon",
@@ -376,9 +376,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 10,
-        "average_temperature": 22.0369,
-        "min_temperature": 17.3373,
-        "max_temperature": 29.2625
+        "average_temperature": 14.3905,
+        "min_temperature": 8.3707,
+        "max_temperature": 23.3045
       },
       "geometry": {
         "type": "Polygon",
@@ -413,9 +413,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 11,
-        "average_temperature": 22.0575,
-        "min_temperature": 17.3395,
-        "max_temperature": 29.2942
+        "average_temperature": 14.3982,
+        "min_temperature": 8.3695,
+        "max_temperature": 23.3191
       },
       "geometry": {
         "type": "Polygon",
@@ -450,9 +450,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 12,
-        "average_temperature": 22.0781,
-        "min_temperature": 17.3418,
-        "max_temperature": 29.326
+        "average_temperature": 14.406,
+        "min_temperature": 8.3683,
+        "max_temperature": 23.3338
       },
       "geometry": {
         "type": "Polygon",
@@ -487,9 +487,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 13,
-        "average_temperature": 22.0984,
-        "min_temperature": 17.344,
-        "max_temperature": 29.3572
+        "average_temperature": 14.4137,
+        "min_temperature": 8.3671,
+        "max_temperature": 23.3482
       },
       "geometry": {
         "type": "Polygon",
@@ -524,9 +524,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 14,
-        "average_temperature": 21.9346,
-        "min_temperature": 17.2516,
-        "max_temperature": 29.1588
+        "average_temperature": 14.2882,
+        "min_temperature": 8.3211,
+        "max_temperature": 23.2039
       },
       "geometry": {
         "type": "Polygon",
@@ -561,9 +561,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 15,
-        "average_temperature": 21.9586,
-        "min_temperature": 17.2544,
-        "max_temperature": 29.1957
+        "average_temperature": 14.2975,
+        "min_temperature": 8.3199,
+        "max_temperature": 23.2211
       },
       "geometry": {
         "type": "Polygon",
@@ -598,9 +598,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 16,
-        "average_temperature": 21.9847,
-        "min_temperature": 17.2576,
-        "max_temperature": 29.2355
+        "average_temperature": 14.3075,
+        "min_temperature": 8.3186,
+        "max_temperature": 23.2397
       },
       "geometry": {
         "type": "Polygon",
@@ -635,9 +635,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 17,
-        "average_temperature": 22.012,
-        "min_temperature": 17.2609,
-        "max_temperature": 29.2774
+        "average_temperature": 14.3182,
+        "min_temperature": 8.3172,
+        "max_temperature": 23.2593
       },
       "geometry": {
         "type": "Polygon",
@@ -672,9 +672,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 18,
-        "average_temperature": 22.0401,
-        "min_temperature": 17.2644,
-        "max_temperature": 29.3202
+        "average_temperature": 14.3291,
+        "min_temperature": 8.3158,
+        "max_temperature": 23.2793
       },
       "geometry": {
         "type": "Polygon",
@@ -709,9 +709,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 19,
-        "average_temperature": 22.0682,
-        "min_temperature": 17.2679,
-        "max_temperature": 29.3632
+        "average_temperature": 14.34,
+        "min_temperature": 8.3145,
+        "max_temperature": 23.2995
       },
       "geometry": {
         "type": "Polygon",
@@ -746,9 +746,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 20,
-        "average_temperature": 22.0957,
-        "min_temperature": 17.2712,
-        "max_temperature": 29.4052
+        "average_temperature": 14.3507,
+        "min_temperature": 8.3131,
+        "max_temperature": 23.3192
       },
       "geometry": {
         "type": "Polygon",
@@ -783,9 +783,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 21,
-        "average_temperature": 21.8933,
-        "min_temperature": 17.1801,
-        "max_temperature": 29.1436
+        "average_temperature": 14.2154,
+        "min_temperature": 8.2735,
+        "max_temperature": 23.1495
       },
       "geometry": {
         "type": "Polygon",
@@ -820,9 +820,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 22,
-        "average_temperature": 21.9233,
-        "min_temperature": 17.1839,
-        "max_temperature": 29.1894
+        "average_temperature": 14.2272,
+        "min_temperature": 8.2722,
+        "max_temperature": 23.171
       },
       "geometry": {
         "type": "Polygon",
@@ -857,9 +857,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 23,
-        "average_temperature": 21.9557,
-        "min_temperature": 17.1882,
-        "max_temperature": 29.2386
+        "average_temperature": 14.24,
+        "min_temperature": 8.2708,
+        "max_temperature": 23.1943
       },
       "geometry": {
         "type": "Polygon",
@@ -894,9 +894,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 24,
-        "average_temperature": 21.9896,
-        "min_temperature": 17.1927,
-        "max_temperature": 29.2903
+        "average_temperature": 14.2535,
+        "min_temperature": 8.2694,
+        "max_temperature": 23.2187
       },
       "geometry": {
         "type": "Polygon",
@@ -931,9 +931,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 25,
-        "average_temperature": 22.0243,
-        "min_temperature": 17.1973,
-        "max_temperature": 29.3431
+        "average_temperature": 14.2672,
+        "min_temperature": 8.2679,
+        "max_temperature": 23.2437
       },
       "geometry": {
         "type": "Polygon",
@@ -968,9 +968,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 26,
-        "average_temperature": 22.0591,
-        "min_temperature": 17.2019,
-        "max_temperature": 29.396
+        "average_temperature": 14.281,
+        "min_temperature": 8.2665,
+        "max_temperature": 23.2687
       },
       "geometry": {
         "type": "Polygon",
@@ -1005,9 +1005,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 27,
-        "average_temperature": 22.093,
-        "min_temperature": 17.2064,
-        "max_temperature": 29.4477
+        "average_temperature": 14.2945,
+        "min_temperature": 8.2651,
+        "max_temperature": 23.2931
       },
       "geometry": {
         "type": "Polygon",
@@ -1042,9 +1042,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 28,
-        "average_temperature": 21.8597,
-        "min_temperature": 17.122,
-        "max_temperature": 29.1311
+        "average_temperature": 14.1563,
+        "min_temperature": 8.2349,
+        "max_temperature": 23.1053
       },
       "geometry": {
         "type": "Polygon",
@@ -1079,9 +1079,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 29,
-        "average_temperature": 21.8945,
-        "min_temperature": 17.1269,
-        "max_temperature": 29.184
+        "average_temperature": 14.1703,
+        "min_temperature": 8.2336,
+        "max_temperature": 23.1304
       },
       "geometry": {
         "type": "Polygon",
@@ -1116,9 +1116,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 30,
-        "average_temperature": 21.932,
-        "min_temperature": 17.1321,
-        "max_temperature": 29.2408
+        "average_temperature": 14.1854,
+        "min_temperature": 8.2323,
+        "max_temperature": 23.1575
       },
       "geometry": {
         "type": "Polygon",
@@ -1153,9 +1153,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 31,
-        "average_temperature": 21.9713,
-        "min_temperature": 17.1376,
-        "max_temperature": 29.3004
+        "average_temperature": 14.2012,
+        "min_temperature": 8.2308,
+        "max_temperature": 23.1858
       },
       "geometry": {
         "type": "Polygon",
@@ -1190,9 +1190,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 32,
-        "average_temperature": 22.0114,
-        "min_temperature": 17.1433,
-        "max_temperature": 29.3612
+        "average_temperature": 14.2174,
+        "min_temperature": 8.2294,
+        "max_temperature": 23.2148
       },
       "geometry": {
         "type": "Polygon",
@@ -1227,9 +1227,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 33,
-        "average_temperature": 22.0515,
-        "min_temperature": 17.1489,
-        "max_temperature": 29.422
+        "average_temperature": 14.2335,
+        "min_temperature": 8.228,
+        "max_temperature": 23.2438
       },
       "geometry": {
         "type": "Polygon",
@@ -1264,9 +1264,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 34,
-        "average_temperature": 22.0907,
-        "min_temperature": 17.1544,
-        "max_temperature": 29.4814
+        "average_temperature": 14.2493,
+        "min_temperature": 8.2265,
+        "max_temperature": 23.2721
       },
       "geometry": {
         "type": "Polygon",
@@ -1301,9 +1301,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 35,
-        "average_temperature": 21.8367,
-        "min_temperature": 17.0827,
-        "max_temperature": 29.1222
+        "average_temperature": 14.1162,
+        "min_temperature": 8.2088,
+        "max_temperature": 23.0751
       },
       "geometry": {
         "type": "Polygon",
@@ -1338,9 +1338,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 36,
-        "average_temperature": 21.8748,
-        "min_temperature": 17.0882,
-        "max_temperature": 29.1799
+        "average_temperature": 14.1317,
+        "min_temperature": 8.2076,
+        "max_temperature": 23.1027
       },
       "geometry": {
         "type": "Polygon",
@@ -1375,9 +1375,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 37,
-        "average_temperature": 21.9158,
-        "min_temperature": 17.0943,
-        "max_temperature": 29.2419
+        "average_temperature": 14.1484,
+        "min_temperature": 8.2063,
+        "max_temperature": 23.1325
       },
       "geometry": {
         "type": "Polygon",
@@ -1412,9 +1412,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 38,
-        "average_temperature": 21.9587,
-        "min_temperature": 17.1006,
-        "max_temperature": 29.3068
+        "average_temperature": 14.1659,
+        "min_temperature": 8.2049,
+        "max_temperature": 23.1635
       },
       "geometry": {
         "type": "Polygon",
@@ -1449,9 +1449,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 39,
-        "average_temperature": 22.0025,
-        "min_temperature": 17.107,
-        "max_temperature": 29.373
+        "average_temperature": 14.1838,
+        "min_temperature": 8.2036,
+        "max_temperature": 23.1953
       },
       "geometry": {
         "type": "Polygon",
@@ -1486,9 +1486,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 40,
-        "average_temperature": 22.0462,
-        "min_temperature": 17.1135,
-        "max_temperature": 29.4391
+        "average_temperature": 14.2017,
+        "min_temperature": 8.2022,
+        "max_temperature": 23.227
       },
       "geometry": {
         "type": "Polygon",
@@ -1523,9 +1523,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 41,
-        "average_temperature": 22.0889,
-        "min_temperature": 17.1198,
-        "max_temperature": 29.5035
+        "average_temperature": 14.2191,
+        "min_temperature": 8.2009,
+        "max_temperature": 23.2579
       },
       "geometry": {
         "type": "Polygon",
@@ -1560,9 +1560,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 42,
-        "average_temperature": 21.8245,
-        "min_temperature": 17.0625,
-        "max_temperature": 29.1173
+        "average_temperature": 14.0955,
+        "min_temperature": 8.1955,
+        "max_temperature": 23.0595
       },
       "geometry": {
         "type": "Polygon",
@@ -1597,9 +1597,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 43,
-        "average_temperature": 21.8644,
-        "min_temperature": 17.0685,
-        "max_temperature": 29.1774
+        "average_temperature": 14.1119,
+        "min_temperature": 8.1943,
+        "max_temperature": 23.0884
       },
       "geometry": {
         "type": "Polygon",
@@ -1634,9 +1634,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 44,
-        "average_temperature": 21.9072,
-        "min_temperature": 17.075,
-        "max_temperature": 29.242
+        "average_temperature": 14.1295,
+        "min_temperature": 8.1931,
+        "max_temperature": 23.1195
       },
       "geometry": {
         "type": "Polygon",
@@ -1671,9 +1671,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 45,
-        "average_temperature": 21.952,
-        "min_temperature": 17.0818,
-        "max_temperature": 29.3095
+        "average_temperature": 14.148,
+        "min_temperature": 8.1919,
+        "max_temperature": 23.152
       },
       "geometry": {
         "type": "Polygon",
@@ -1708,9 +1708,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 46,
-        "average_temperature": 21.9976,
-        "min_temperature": 17.0888,
-        "max_temperature": 29.3784
+        "average_temperature": 14.1668,
+        "min_temperature": 8.1906,
+        "max_temperature": 23.1852
       },
       "geometry": {
         "type": "Polygon",
@@ -1745,9 +1745,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 47,
-        "average_temperature": 22.0432,
-        "min_temperature": 17.0958,
-        "max_temperature": 29.4471
+        "average_temperature": 14.1855,
+        "min_temperature": 8.1893,
+        "max_temperature": 23.2183
       },
       "geometry": {
         "type": "Polygon",
@@ -1782,9 +1782,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 48,
-        "average_temperature": 22.0876,
-        "min_temperature": 17.1025,
-        "max_temperature": 29.5141
+        "average_temperature": 14.2038,
+        "min_temperature": 8.188,
+        "max_temperature": 23.2505
       },
       "geometry": {
         "type": "Polygon",
@@ -1819,9 +1819,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 49,
-        "average_temperature": 21.821,
-        "min_temperature": 17.0573,
-        "max_temperature": 29.1155
+        "average_temperature": 14.0902,
+        "min_temperature": 8.1921,
+        "max_temperature": 23.0553
       },
       "geometry": {
         "type": "Polygon",
@@ -1856,9 +1856,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 50,
-        "average_temperature": 21.8614,
-        "min_temperature": 17.0636,
-        "max_temperature": 29.1762
+        "average_temperature": 14.1069,
+        "min_temperature": 8.1911,
+        "max_temperature": 23.0846
       },
       "geometry": {
         "type": "Polygon",
@@ -1893,9 +1893,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 51,
-        "average_temperature": 21.9047,
-        "min_temperature": 17.0704,
-        "max_temperature": 29.2413
+        "average_temperature": 14.1248,
+        "min_temperature": 8.19,
+        "max_temperature": 23.1161
       },
       "geometry": {
         "type": "Polygon",
@@ -1930,9 +1930,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 52,
-        "average_temperature": 21.9499,
-        "min_temperature": 17.0774,
-        "max_temperature": 29.3094
+        "average_temperature": 14.1435,
+        "min_temperature": 8.1888,
+        "max_temperature": 23.149
       },
       "geometry": {
         "type": "Polygon",
@@ -1967,9 +1967,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 53,
-        "average_temperature": 21.996,
-        "min_temperature": 17.0846,
-        "max_temperature": 29.3789
+        "average_temperature": 14.1626,
+        "min_temperature": 8.1876,
+        "max_temperature": 23.1825
       },
       "geometry": {
         "type": "Polygon",
@@ -2004,9 +2004,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 54,
-        "average_temperature": 22.042,
-        "min_temperature": 17.0918,
-        "max_temperature": 29.4482
+        "average_temperature": 14.1817,
+        "min_temperature": 8.1864,
+        "max_temperature": 23.216
       },
       "geometry": {
         "type": "Polygon",
@@ -2041,9 +2041,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 55,
-        "average_temperature": 22.0869,
-        "min_temperature": 17.0988,
-        "max_temperature": 29.5157
+        "average_temperature": 14.2003,
+        "min_temperature": 8.1853,
+        "max_temperature": 23.2486
       },
       "geometry": {
         "type": "Polygon",
@@ -2078,9 +2078,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 56,
-        "average_temperature": 21.8238,
-        "min_temperature": 17.063,
-        "max_temperature": 29.1159
+        "average_temperature": 14.0958,
+        "min_temperature": 8.196,
+        "max_temperature": 23.0593
       },
       "geometry": {
         "type": "Polygon",
@@ -2115,9 +2115,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 57,
-        "average_temperature": 21.8636,
-        "min_temperature": 17.0693,
-        "max_temperature": 29.1758
+        "average_temperature": 14.1124,
+        "min_temperature": 8.195,
+        "max_temperature": 23.0883
       },
       "geometry": {
         "type": "Polygon",
@@ -2152,9 +2152,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 58,
-        "average_temperature": 21.9064,
-        "min_temperature": 17.0761,
-        "max_temperature": 29.2402
+        "average_temperature": 14.1302,
+        "min_temperature": 8.194,
+        "max_temperature": 23.1194
       },
       "geometry": {
         "type": "Polygon",
@@ -2189,9 +2189,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 59,
-        "average_temperature": 21.9511,
-        "min_temperature": 17.0832,
-        "max_temperature": 29.3075
+        "average_temperature": 14.1488,
+        "min_temperature": 8.1929,
+        "max_temperature": 23.152
       },
       "geometry": {
         "type": "Polygon",
@@ -2226,9 +2226,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 60,
-        "average_temperature": 21.9967,
-        "min_temperature": 17.0904,
-        "max_temperature": 29.376
+        "average_temperature": 14.1677,
+        "min_temperature": 8.1918,
+        "max_temperature": 23.1852
       },
       "geometry": {
         "type": "Polygon",
@@ -2263,9 +2263,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 61,
-        "average_temperature": 22.0422,
-        "min_temperature": 17.0977,
-        "max_temperature": 29.4444
+        "average_temperature": 14.1866,
+        "min_temperature": 8.1907,
+        "max_temperature": 23.2183
       },
       "geometry": {
         "type": "Polygon",
@@ -2300,9 +2300,9 @@
       "type": "Feature",
       "properties": {
         "tile_id": 62,
-        "average_temperature": 22.0865,
-        "min_temperature": 17.1047,
-        "max_temperature": 29.5111
+        "average_temperature": 14.205,
+        "min_temperature": 8.1896,
+        "max_temperature": 23.2505
       },
       "geometry": {
         "type": "Polygon",

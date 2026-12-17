@@ -30,7 +30,7 @@ const job = await api('/heatmap', {
       features: [{ type: 'Feature', properties: {},
         geometry: { type: 'Polygon', coordinates: [area] } }],
     },
-    date_time: { start_date: '2025-07-15', filter_type: 3 }, // one full day
+    date_time: { start_date: '2022-01-20', filter_type: 3 }, // one full day
     granularity: 100, // tile size in metres
   }),
 });
@@ -41,7 +41,8 @@ console.log('Submitted:', id);
 for (let attempt = 1; attempt <= 60; attempt++) {
   await new Promise((resolve) => setTimeout(resolve, 5000));
   const { data } = await api(`/status/${id}`);
-  console.log(`Check ${attempt}: ${data.status}`);
+      // Print only the summary numbers, not the long chart arrays
+    console.log(data.result.stats_data.temperature_stats);
 
   if (data.status === 'Completed') {
     console.log(data.result.stats_data); // temperature summary
